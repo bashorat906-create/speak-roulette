@@ -1,0 +1,128 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    width: 90%;
+    max-width: 650px;
+    text-align: center;
+    padding: 30px;
+    background: #151d32;
+    border: 1px solid #293653;
+    border-radius: 25px;
+    box-shadow: 0 0 40px #0008;
+}
+
+header h1 {
+    color: #60e6ff;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #aab6d3;
+}
+
+.level {
+    margin: 30px 0;
+}
+
+.level span {
+    background: #233c57;
+    color: #60e6ff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.roulette {
+    margin: 35px 0;
+}
+
+.roulette-circle {
+    font-size: 100px;
+    animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-12px) rotate(10deg);
+    }
+}
+
+.question-box {
+    background: #202b44;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.question-box h2 {
+    color: #60e6ff;
+    margin-bottom: 12px;
+}
+
+.question-box p {
+    color: #b9c4db;
+}
+
+button {
+    border: none;
+    padding: 16px 25px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#spinBtn {
+    background: linear-gradient(135deg, #00d4ff, #667aff);
+    color: white;
+    width: 100%;
+}
+
+#spinBtn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #00d4ff77;
+}
+
+.speaking-section {
+    margin-top: 25px;
+}
+
+#micBtn {
+    background: #263b59;
+    color: #60e6ff;
+    border: 1px solid #60e6ff;
+}
+
+#micBtn:hover {
+    background: #345477;
+}
+
+#status {
+    color: #aab6d3;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+footer {
+    margin-top: 30px;
+    color: #72809c;
+    font-size: 12px;
+}
